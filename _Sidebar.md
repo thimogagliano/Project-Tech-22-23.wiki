@@ -3,7 +3,7 @@
 * [Target Audience](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Target-Audience)
 * [Job Stories](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Job-stories)
 * [Requirements](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Requirements)
-* [Design & Styling](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Design-&-Styling
+* [Design & Styling](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Design-&-Styling)
 * [Interface](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Interface)
 
 ## Configuration
