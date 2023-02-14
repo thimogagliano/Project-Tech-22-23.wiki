@@ -1,0 +1,28 @@
+## Concept
+* [Ideas & Concept](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Concept)
+* [Target Audience]()
+* [Job Stories](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Job-stories)
+* [Requirements](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Requirements)
+* [Design & Styling]()
+* [Interface](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Interface)
+
+## Configuration
+* [Version Control]()
+* [Local Dev Environment]()
+* [Linters and Standards]()
+* [Deployment]()
+
+## Server-side
+* [Templating engine]()
+* [Application structure]()
+* [Database structure]()
+
+## Client-side
+* [Progressive Enhancement]()
+* [API's research]()
+* [Client-side Component]()
+
+## Meta 
+* [Feedback]()
+* [Process]()
+* [Resources]()
