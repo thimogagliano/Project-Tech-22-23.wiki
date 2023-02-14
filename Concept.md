@@ -5,10 +5,10 @@ Voor de matching applicatie had ik al eerder het idee om een soort sociale appli
 Er zijn websites die een groot aanbod aan festivals laten zien en die gebruik maken van filters zodat je gemakkelijker kunt zoeken naar de festivals waar je wellicht in geïnteresseerd bent. Een voorbeeld van zo'n website is [festivalfans.nl](https://festivalfans.nl/) waarbij je op de home-pagina kunt zoeken naar festivals.
 
 <img>
-![festivalfans-home](https://user-images.githubusercontent.com/94388546/218780683-e465e50a-4437-4d44-9acc-a11688c46e06.jpg)
+![festivalfans-home](https://user-images.githubusercontent.com/94388546/218781388-1c7864d6-bd0e-48f9-9233-d6bdb7ca03a9.jpg)
 </img>
 
-De website heeft ook een [agenda](https://festivalfans.nl/agenda/) pagina waarin je chronologisch kunt bekijken welke festivals er de komende tijd zijn en heb je de mogelijkheid om deze een like te geven, dit heeft tevens alleen zin wanneer je geregistreerd bent op de website.
+De website heeft ook een [agenda pagina](https://festivalfans.nl/agenda/) waarin je chronologisch kunt bekijken welke festivals er de komende tijd zijn en heb je de mogelijkheid om deze een like te geven, dit heeft tevens alleen zin wanneer je geregistreerd bent op de website.
 
 <img>
 ![festivalfans-agenda](https://user-images.githubusercontent.com/94388546/218776336-b80dbdd7-e1b4-4ed9-bf7e-f97e95f91ed9.jpg)
