@@ -1,6 +1,6 @@
 # Concept
 
-Voor de matching applicatie had ik al eerder het idee om een soort sociale applicatie te maken voor jongeren die graag een festival willen bezoeken. Hier kunnen jongeren hun voorkeuren invullen voor bijvoorbeeld artiesten, muziekgenres, !! waarbij ze gekoppeld worden aan een festival dat bij hun zou kunnen passen. Zo is het gemakkelijker voor de gebruiker om tussen ontzettend veel festivals te kiezen en kunnen ze ook contact opnemen met gebruikers die dezelfde interesses hebben om gezamenlijk naar een festival te gaan.
+Voor de matching applicatie had ik al eerder het idee om een soort sociale applicatie te maken voor jongeren die graag een festival willen bezoeken en nog niet eerder naar een festival zijn geweest of hier niks vanaf weten. Hier kunnen jongeren hun voorkeuren invullen voor bijvoorbeeld artiesten, muziekgenres, !! waarbij ze gekoppeld worden aan een festival dat bij hun zou kunnen passen. Zo is het gemakkelijker voor de gebruiker om tussen ontzettend veel festivals te kiezen en kunnen ze ook contact opnemen met gebruikers die dezelfde interesses hebben om gezamenlijk naar een festival te gaan.
 
 Er zijn websites die een groot aanbod aan festivals laten zien en die gebruik maken van filters zodat je gemakkelijker kunt zoeken naar de festivals waar je wellicht in geïnteresseerd bent. Een voorbeeld van zo'n website is [festivalfans.nl](https://festivalfans.nl/) waarbij je op de home-pagina kunt zoeken naar festivals.
 
