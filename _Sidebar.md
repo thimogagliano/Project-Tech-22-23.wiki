@@ -7,7 +7,7 @@
 * [Interface](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Interface)
 
 ## Configuration
-* [Version Control]()
+* [Version Control](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Version-Control)
 * [Local Dev Environment]()
 * [Linters and Standards]()
 * [Deployment]()
@@ -18,7 +18,7 @@
 * [Database structure]()
 
 ## Client-side
-* [Progressive Enhancement]()
+* [Progressive Enhancement](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Progressive-Enhancement)
 * [API's research]()
 * [Client-side Component]()
 
