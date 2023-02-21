@@ -9,7 +9,7 @@
 ## Configuration
 * [Version Control](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Version-Control)
 * [Local Dev Environment]()
-* [Linters and Standards]()
+* [Linters and Standards](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Linters-and-Standards)
 * [Deployment]()
 
 ## Server-side
