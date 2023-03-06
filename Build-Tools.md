@@ -1,1 +1,2 @@
 # Build Tools
+De buildtool waarmee ik in dit project wil gaan werken is Sass/SCSS. Voorgaand jaar heb ik hier al een beetje mee kunnen werken en de manier waarop het wordt geschreven vind ik duidelijk en het werkt ook makkelijk.
