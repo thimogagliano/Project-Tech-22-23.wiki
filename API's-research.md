@@ -4,5 +4,7 @@ Voor een API heb ik gekeken naar web API's die beschikbaar zijn om te gebruiken.
 - HTML DOM API, opent veel mogelijkheden voor het document object model in de HTML.
 - Fetsch API, geeft een javascript interface waarmee je voor toegang tot en het gebruiken van onderdelen van het protocol zoals verzoeken en antwoorden.
 
-Voor een third party API kan de web API van SPotify wel handig zijn om dingen als artiesten, nummers en misschien ook genres te gebruiken voor de gebruiker om daarmee 
+Voor een third party API wil ik iets gebruiken waarmee gebruikers kunnen zien welke bestaande genres er zijn van muziek of een API die iets van data van festivals kan laten zien voor de gebruiker. Ik heb gekeken naar een API die genres kan laten zien van muziek maar heb hier niks van kunnen vinden anders dan API's van bijvoorbeeld Deezer of Spotify. Deze API's zijn alleen gefocust op de data binnen hun eigen applicatie zoals nummers, albums en artiesten.
+
+Wel heb ik een API genaamd 'Songkick API' gevonden die data kan laten zien van voorgaande en toekomstige evenementen rond een bepaalde locatie. Deze API lijkt me wel veelbelovend voor het concept.
 
