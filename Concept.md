@@ -15,3 +15,6 @@ De website heeft ook een [agenda pagina](https://festivalfans.nl/agenda/) waarin
 Daarnaast kun je ook een account aanmaken op de website waarin je je persoonlijke festivalagenda kunt bekijken en bijhouden door festivals te liken, hierdoor krijg je ook informatie over de festivals te zien. Ook kun je links via de instellingen genres, steden, en artiesten selecteren naar je eigen voorkeur.
 
 ![festivalfans-account](https://user-images.githubusercontent.com/94388546/218777529-d9c9386c-8cf7-4e63-be43-f29254e4d690.jpg)
+
+### Bronnen
+- https://festivalfans.nl/
