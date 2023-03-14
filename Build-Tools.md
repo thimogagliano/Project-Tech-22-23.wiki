@@ -13,5 +13,17 @@ $sec-style-color: #a73534;
 ```
 
 Hieronder is een voorbeeld te zien van de styling in CSS met daarna een voorbeeld in SCSS met dezelfde styling.
+CSS
 ![css-buildtool](https://user-images.githubusercontent.com/94388546/224986352-0c5009a7-9259-46db-b7a9-1157af1932b3.jpg)
+SCSS
 ![scss-buildtool](https://user-images.githubusercontent.com/94388546/224986376-4643e2e8-d0dd-44d0-8ffc-36938332caa3.jpg)
+
+De styling wordt hierbij geschreven in een `style.scss` bestand waarna deze wordt omgezet in een `style.css` bestand door middel van een run script dat ik in `package.json` heb gezet. Dit run script voert parallel de scripts 'node-sass' (voor scss naar css) en 'nodemon' (voor server)  uit waarbij de styling en de server automatisch refreshen bij aanpassingen. Het is alleen opletten dat er geen `.css` bestand naar GitHub wordt gepushed omdat dit voor conflicten kan zorgen.
+Het run script in `package.json` genaamd 'dev':
+```json
+"dev": "npm-run-all --parallel node-sass nodemon"
+```
+
+### Bronnen
+- https://sass-lang.com/guide
+- https://www.youtube.com/watch?v=EsSHjDo0Y3E
