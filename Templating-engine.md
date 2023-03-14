@@ -26,3 +26,7 @@ Features die ik handig vind voor het gebruiken in de applicatie:
 * Code die met `includes` en de vele types van includes in een `.ejs` bestand kan worden toegevoegd.
 * HTML syntax die volledig wordt ondersteund binnen EJS en ook zonder problemen in `.ejs` bestanden kan worden geschreven.
 
+### Bronnen
+- https://pugjs.org/api/getting-started.html
+- https://squirrelly.js.org/
+- https://ejs.co/
