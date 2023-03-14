@@ -10,3 +10,7 @@ Op het moodbord staan ook meerdere families van typografie waaruit ik vorig jaar
 
 ### Branding
 Ik heb de applicatie Festifriends genoemd omdat de kern van de applicatie ligt bij het ontmoeten van mensen met dezelfde interesses in muzieksmaak om samen naar een festival te kunnen gaan.
+
+### Bronnen
+- https://festivalfans.nl/
+- https://coolors.co/
