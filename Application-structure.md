@@ -1,7 +1,9 @@
 # Application structure
 
 ### Cliënt / server work flow
-Hoe de cliënt samenwerkt met de server is in een stukje voorbeeldcode hieronder te zien. Wanneer er op de pagina '/social' wordt gezocht naar een muziekgenre, wordt de input met een POST request gestuurd naar '/socialresult' via onderstaande route. Hierbij wordt de input omgezet in een variabele wat kan worden gebruikt in een `query` waarmee MongoDb kan zoeken naar data in de verbonden database wat wordt opgeslagen in `cursor`. Vervolgens wordt deze data van de `cursor` omgezet in leesbare data voor de HTML wat wordt opgeslagen in de variabele `data` die in ```res.render('./pages/socialresults', {
+Hoe de cliënt samenwerkt met de server is in een stukje voorbeeldcode hieronder te zien. Wanneer er op de pagina '/social' wordt gezocht naar een muziekgenre, wordt de input met een POST request gestuurd naar '/socialresult' via onderstaande route. Hierbij wordt de input omgezet in een variabele wat kan worden gebruikt in een `query` waarmee MongoDb kan zoeken naar data in de verbonden database wat wordt opgeslagen in `cursor`. Vervolgens wordt deze data van de `cursor` omgezet in leesbare data voor de HTML wat wordt opgeslagen in de variabele `data` die in 
+```
+res.render('./pages/socialresults', {
         title: 'Social results',
         data,
         formData
