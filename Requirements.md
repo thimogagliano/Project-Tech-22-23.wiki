@@ -9,17 +9,17 @@ Dit vertaald zich in de volgende feature: Het liken/favorieten van andere gebrui
 
 Voor de requirements list gebruik ik de job stories die ik heb gemaakt en het onderzoek naar soortgelijke applicaties om te bepalen wat er ercht nodig is en wat leuk is om erbij te hebben. Dit doe ik volgens de MoSCoW methode.
 
-##### Must Haves
+#### Must Haves
 
 De gebruiker moet...
 - Een voorkeur kunnen invullen om mee te zoeken.
 - Naar andere gebruikers kunnen zoeken met deze voorkeuren.
 - Gebruikers kunnen liken.
 
-##### Should haves
+#### Should haves
 - Een gebruiker een berichtje kunnen sturen.
 - Gelikede gebruikers kunnen un-liken.
 - Kunnen zoeken met meerdere soorten voorkeuren.
 
-##### Could haves
+#### Could haves
 - Een account kunnen aanmaken om onder andere voorkeuren op te slaan.
