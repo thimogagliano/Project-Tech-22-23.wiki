@@ -13,8 +13,10 @@ $sec-style-color: #a73534;
 ```
 
 Hieronder is een voorbeeld te zien van de styling in CSS met daarna een voorbeeld in SCSS met dezelfde styling.
+<br></br>
 CSS
 ![css-buildtool](https://user-images.githubusercontent.com/94388546/224986352-0c5009a7-9259-46db-b7a9-1157af1932b3.jpg)
+<br></br>
 SCSS
 ![scss-buildtool](https://user-images.githubusercontent.com/94388546/224986376-4643e2e8-d0dd-44d0-8ffc-36938332caa3.jpg)
 
