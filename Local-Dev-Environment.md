@@ -18,7 +18,9 @@ In 'Visual Studio Code' is het ook erg makkelijk om plugins te installeren wat o
 - Intellicode, hiermee kun je voorbeelden krijgen van API's waarmee je verbinding kunt maken.
 
 #### Custom files
-Ik heb geen custom dotfiles andere dan een .prettierignore en een .eslintignore waarin staat welke files er niet hoeven te worden gecheckt voor de linter en formatter. Ook heb ik geen veranderingen gedaan aan de settings.json van de code editor.
+Ik heb geen custom dotfiles anders dan een .prettierignore en een .eslintignore waarin staat welke files er niet hoeven te worden gecheckt voor de linter en formatter. Ook heb ik geen veranderingen gedaan aan de settings.json van de code editor.
+
+Later in het project heb ik wel een .env toegevoegd waarin ik belangrijke informatie zet die niet naar github moet worden gepushed zoals de URI van de database.
 
 ### CLI
 Voor de Command Line Interface gebruik ik Powershell van windows zelf wat fijn werkt en waaraan ik verder geen persoonlijke aanpassingen heb gedaan zoals thema's. Ook gebruik ik de terminal in VS Code wanneer ik bijvoorbeeld een run script heb lopen in Powershell en een npm package wil installeren of een andere commando wil uitvoeren.
