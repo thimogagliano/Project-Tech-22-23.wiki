@@ -1,2 +1,17 @@
 # Build Tools
 De buildtool waarmee ik in dit project wil gaan werken is Sass/SCSS. Voorgaand jaar heb ik hier al een beetje mee kunnen werken en de manier waarop het wordt geschreven vind ik duidelijk en het werkt ook makkelijk.
+
+SCSS kan op dezelfde manier worden geschreven als CSS alleen heeft SCSS meer mogelijkheden zoals het gebruik van variabelen voor meermalig gebruik van bijvoorbeeld kleuren en kan de styling worden ingesprongen voor overzichtelijke en handige styling van geneste elementen. Een voorbeeld van de variabelen in SCSS is hieronder te zien.
+```scss
+$font-stack: Helvetica, Arial, sans-serif;
+$prim-backgr-color: #201030;
+$sec-backgr-color: #d3d3d3;
+$prim-button-color: #1160a3;
+$sec-text-color: #fdfdfd;
+$prim-style-and-title-color: #e08c46;
+$sec-style-color: #a73534;
+```
+
+Hieronder is een voorbeeld te zien van de styling in CSS met daarna een voorbeeld in SCSS met dezelfde styling.
+![css-buildtool](https://user-images.githubusercontent.com/94388546/224986352-0c5009a7-9259-46db-b7a9-1157af1932b3.jpg)
+![scss-buildtool](https://user-images.githubusercontent.com/94388546/224986376-4643e2e8-d0dd-44d0-8ffc-36938332caa3.jpg)
