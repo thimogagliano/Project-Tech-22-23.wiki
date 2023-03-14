@@ -15,7 +15,7 @@ Dat werkte wel waarbij ik error meldingen kreeg in de terminal en ook in de `ser
 Wat me toen opviel was dat de errors niet over de syntax gingen maar meer over variabelen die wel nodig zijn voor de werking van het bestand maar voorderest niet opnieuw worden gebruikt. In de afbeelding hieronder is bovenaan `/* eslint-disable */` te zien wat ervoor zorgt dat de errors in dit bestand worden genegeerd en de hinderlijke rode lijntjes verdwijnen die bijvoorbeeld onderaan in de afbeelding onder ```const dotenv = require('dotenv').config();``` te zien zouden zijn.
 ![eslint-fix](https://user-images.githubusercontent.com/94388546/224967809-2eff56c7-79ee-486d-a5ac-94c6c8aaa33e.jpg)
 
-Ook heb ik een `.elsintignore` file aangemaakt voor files die ESlint kan negeren.
+Ook heb ik een `.elsintignore` file aangemaakt voor files die ESlint kan negeren wanneer het draait.
 ![eslintignore](https://user-images.githubusercontent.com/94388546/224970404-f346657f-2943-430d-8a25-21e465e92b2d.jpg)
 
 
