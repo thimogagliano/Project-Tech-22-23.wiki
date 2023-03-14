@@ -10,7 +10,7 @@
 * [Version Control](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Version-Control)
 * [Local Dev Environment](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Local-Dev-Environment)
 * [Linters and Standards](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Linters-and-Standards)
-* [Deployment]()
+* [Deployment](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Deployment)
 
 ## Server-side
 * [Templating engine](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Templating-engine)
