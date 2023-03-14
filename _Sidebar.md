@@ -14,7 +14,7 @@
 
 ## Server-side
 * [Templating engine](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Templating-engine)
-* [Application structure]()
+* [Application structure](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Application-structure)
 * [Database structure](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Database-Structure)
 
 ## Client-side
