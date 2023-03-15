@@ -16,7 +16,7 @@ Ik heb de Interaction Observer API toegepast om een 'Naar begin' knop te maken z
 ### Implementatie van web API
 De code die ik gebruik voor de web API 'Interaction Observer' staat in het mapje `public` genaamd `api.js`. De code is hieronder te zien;
 ```javascript
-const listItem = document.querySelector('.titlesection');
+const titleSection = document.querySelector('.titlesection');
 
 const naarBovenButton = document.querySelector('.naarBegin')
 
@@ -34,7 +34,7 @@ const observer = new IntersectionObserver(function(entries, observer) {
     });
 }, options);
 
-observer.observe(listItem);
+observer.observe(titleSection);
 ```
 De variabelen die ik aanroep in `api.js` zijn hieronder in de HTML te zien:
 ```html
@@ -100,4 +100,9 @@ naar
 ```scss
     bottom: -100px;
 ```
+
+### Bronnen
+- https://www.youtube.com/watch?v=T8EYosX4NOo (voornamelijk)
+- https://codyhouse.co/gem/back-to-top/
+- https://css-tricks.com/how-to-make-an-unobtrusive-scroll-to-top-button/
 
