@@ -92,12 +92,12 @@ a.naarBeginZichtbaar {
     transition: 0.2s;
 }
 ```
-Bij de styling is het enige wat verander de 
+Bij de styling is het enige wat is veranderd de 
 ```scss
-bottom: -100px;
+    bottom: -100px;
 ```
 naar
 ```scss
-bottom: -100px;
+    bottom: -100px;
 ```
 
