@@ -38,19 +38,19 @@ observer.observe(titleSection);
 ```
 De variabelen die ik aanroep in `api.js` zijn hieronder in de HTML te zien:
 ```html
-<main>
-        <section class="titlesection">
-            <h3><%= title %></h3>
-        </section>
-        <section>
-            <% festivals.forEach(festivals => { %>
-                <section class="listitem">
-                    <h3>Festival: <%= festivals.naam %></h3>
-                    <li>Datum: <%= festivals.datum %></li>
-                    <li>Muziekgenres: <%= festivals.genres %></li>
-                </section>
-            <% }); %>
-        </section>
+    <main>
+    <section class="titlesection">
+        <h3><%= title %></h3>
+    </section>
+    <section>
+        <% festivals.forEach(festivals => { %>
+            <section class="listitem">
+                <h3>Festival: <%= festivals.naam %></h3>
+                <li>Datum: <%= festivals.datum %></li>
+                <li>Muziekgenres: <%= festivals.genres %></li>
+            </section>
+        <% }); %>
+    </section>
     </main>
     <footer>
         <a href="#" class="naarBegin">Naar begin</a>
