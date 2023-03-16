@@ -53,6 +53,7 @@ select:valid {
 }
 ```
 Onderstaande linker afbeelding wanneer Javascript uit staat en er geen genre is ingevoerd. De rechter laat zien wanneer er een genre is geselecteerd wanneer javascript uit staat.
+<br></br>
 <img src="https://user-images.githubusercontent.com/94388546/225768128-1aabda4e-1ead-4339-9bf8-e1cf362783b2.jpg" width="250">
 <img src="https://user-images.githubusercontent.com/94388546/225768139-307cfd3c-12fc-4b55-ad64-67efcfeada7d.jpg" width="250">
 
