@@ -39,7 +39,7 @@ Wat er te zien is in deze code is het gebruik van de nieuwe ES6 syntax. Ik gebru
 ### CSS enhancement 
 Ik gebruik de buildtool van Sass om SCSS te schrijven in [`style.scss`](https://github.com/thimogagliano/Project-Tech-22-23/blob/main/styles/style.scss) wat wordt omgezet in CSS, hier is meer van te lezen onder het kopje: [Build-Tools](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Build-Tools)
 
-Onderstaande styling zorgt voor een simpele form validatie wanneer Javascript uit staat in combinatie met een `required` op de `select` in [social](https://github.com/thimogagliano/Project-Tech-22-23/blob/main/styles/style.scss). De `required` zorgt ervoor dat er een melding wordt gegeven als er geen genre is geselecteerd en er dus ook geen actie wordt uitgevoerd.
+Onderstaande styling zorgt voor een simpele form validatie wanneer Javascript uit staat in combinatie met een `required` op de `select` in [`social.ejs`](https://github.com/thimogagliano/Project-Tech-22-23/blob/main/views/pages/social.ejs). De `required` zorgt ervoor dat er een melding wordt gegeven als er geen genre is geselecteerd en er dus ook geen actie wordt uitgevoerd.
 ```html
 <select id="genres" name="genres" size="10" required>
 ```
