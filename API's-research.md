@@ -105,6 +105,7 @@ naar
 ```scss
     bottom: -100px;
 ```
+
 Daarbij zorgt onderstaande code ervoor dat het scrollen vloeiend verloopt.
 ```scss
 html {
