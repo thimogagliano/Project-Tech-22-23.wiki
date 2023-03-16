@@ -34,6 +34,9 @@ zoekKnop.addEventListener('click', () => {
     }
 });
 ```
+Onderstaande link laat zien hoe dit werkt op de webpagina:
+https://share.vidyard.com/watch/u6fMzP8L9AHCupFBkwZMQL?
+
 Wat er te zien is in deze code is het gebruik van de nieuwe ES6 syntax. Ik gebruik `const` voor het declareren van constante variabelen en ik gebruik arrow functions om de code netter en korter te kunnen schrijven.
 
 ### CSS enhancement 
@@ -48,6 +51,9 @@ select:valid {
     border: 2px solid green;
 }
 ```
+Onderstaande linker afbeelding wanneer Javascript uit staat en er geen genre is ingevoerd. De rechter laat zien wanneer er een genre is geselecteerd wanneer javascript uit staat.
+![form-validation-javauit](https://user-images.githubusercontent.com/94388546/225768128-1aabda4e-1ead-4339-9bf8-e1cf362783b2.jpg)
+![valid-javauit](https://user-images.githubusercontent.com/94388546/225768139-307cfd3c-12fc-4b55-ad64-67efcfeada7d.jpg)
 
 Onderstaande code van de HTML laat de knoppen zien waar de gebruiker op kan klikken voor het liken/unliken. Hier is de Like/Remove tekst te zien in de button, maar deze is niet te zien wanneer CSS aan staat.
 ```html
