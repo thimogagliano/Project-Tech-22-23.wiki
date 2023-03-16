@@ -53,8 +53,8 @@ select:valid {
 }
 ```
 Onderstaande linker afbeelding wanneer Javascript uit staat en er geen genre is ingevoerd. De rechter laat zien wanneer er een genre is geselecteerd wanneer javascript uit staat.
-<img src="https://user-images.githubusercontent.com/94388546/225768128-1aabda4e-1ead-4339-9bf8-e1cf362783b2.jpg" width="200">
-<img src="https://user-images.githubusercontent.com/94388546/225768139-307cfd3c-12fc-4b55-ad64-67efcfeada7d.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/94388546/225768128-1aabda4e-1ead-4339-9bf8-e1cf362783b2.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/94388546/225768139-307cfd3c-12fc-4b55-ad64-67efcfeada7d.jpg" width="400">
 
 #### HTML knoppen zichtbaar zonder CSS
 Onderstaande code van de HTML laat de knoppen zien waar de gebruiker op kan klikken voor het liken/unliken. Hier is de Like/Remove tekst te zien in de button, maar deze is niet te zien wanneer CSS aan staat.
