@@ -106,18 +106,7 @@ naar
     bottom: -100px;
 ```
 Via onderstaande link is te zien hoe dit eruitziet op de webpagina:
-
-<script type="text/javascript" async src="https://play.vidyard.com/embed/v4.js"></script>
-
-<!-- Put this wherever you would like your player to appear -->
-<img
-  style="width: 100%; margin: auto; display: block;"
-  class="vidyard-player-embed"
-  src="https://play.vidyard.com/DzbsVSDWKLV5ExiLUjEgSD.jpg"
-  data-uuid="DzbsVSDWKLV5ExiLUjEgSD"
-  data-v="4"
-  data-type="inline"
-/>
+https://share.vidyard.com/watch/DzbsVSDWKLV5ExiLUjEgSD?
 
 ### Bronnen
 - https://www.youtube.com/watch?v=T8EYosX4NOo (voornamelijk)
