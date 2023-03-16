@@ -42,6 +42,7 @@ Wat er te zien is in deze code is het gebruik van de nieuwe ES6 syntax. Ik gebru
 ### CSS enhancement 
 Ik gebruik de buildtool van Sass om SCSS te schrijven in [`style.scss`](https://github.com/thimogagliano/Project-Tech-22-23/blob/main/styles/style.scss) wat wordt omgezet in CSS, hier is meer van te lezen onder het kopje: [Build-Tools](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Build-Tools)
 
+#### Form validatie
 Onderstaande styling zorgt voor een simpele form validatie wanneer Javascript uit staat in combinatie met een `required` op de `select` in [`social.ejs`](https://github.com/thimogagliano/Project-Tech-22-23/blob/main/views/pages/social.ejs). De `required` zorgt ervoor dat er een melding wordt gegeven als er geen genre is geselecteerd en er dus ook geen actie wordt uitgevoerd.
 ```html
 <select id="genres" name="genres" size="10" required>
@@ -55,6 +56,7 @@ Onderstaande linker afbeelding wanneer Javascript uit staat en er geen genre is 
 ![form-validation-javauit](https://user-images.githubusercontent.com/94388546/225768128-1aabda4e-1ead-4339-9bf8-e1cf362783b2.jpg)
 ![valid-javauit](https://user-images.githubusercontent.com/94388546/225768139-307cfd3c-12fc-4b55-ad64-67efcfeada7d.jpg)
 
+#### HTML knoppen zichtbaar zonder CSS
 Onderstaande code van de HTML laat de knoppen zien waar de gebruiker op kan klikken voor het liken/unliken. Hier is de Like/Remove tekst te zien in de button, maar deze is niet te zien wanneer CSS aan staat.
 ```html
 <button name="like" type="submit" value="<%= match.gebruikersnaam %>"><img src="/images/user-like-icon.svg" alt="like icoontje"/>Like</button>
@@ -84,3 +86,70 @@ Wanneer de CSS uit staat wordt alleen de HTML geladen en is het volgende te zien
 ![css-unlike-disable](https://user-images.githubusercontent.com/94388546/225763135-9353ee80-c709-42fa-b4e5-cb949d229bc2.jpg)
 
 Hierdoor weet de gebruiker alsnog wat de knoppen doen.
+
+#### Feedback knoppen CSS pseudo-classes
+Met pseudo-classes wordt er feedback aan de gebruiker gegeven wanneer er biijvoorbeeld wordt gehoverd, gefocust of geklikt op knoppen en links die knoppen zijn. De volgende code heb ik in SCSS gebruikt om dit te doen.
+```scss
+form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+    input:hover {
+        border: 2px solid $prim-button-color;
+        background-color: $sec-text-color;
+        color: $prim-button-color;
+        transition: 0.2s;
+        padding: 0.4em;
+        cursor: pointer;
+    }
+
+    input:focus {
+        border: 2px solid $prim-button-color;
+        background-color: $sec-text-color;
+        color: $prim-button-color;
+        transition: 0.2s;
+        padding: 0.4em;
+        cursor: pointer;
+    }
+    
+    input:active {
+        border: 2px solid $prim-button-color;
+        background-color: $sec-backgr-color;
+        color: $prim-button-color;
+        transition: 0.2s;
+        padding: 0.4em;
+        cursor: pointer;
+    }
+}
+```
+```scss
+select:hover {
+    cursor: pointer;
+    background-color: $sec-backgr-color;
+}
+
+select:focus {
+    background-color: $sec-backgr-color;
+}
+
+select:valid {
+    border: 2px solid green;
+}
+```
+```scss
+button:hover {
+    cursor: pointer;
+}
+```
+```scss
+
+```
+
+### Bronnen
+- https://codyhouse.co/gem/back-to-top/
+- https://css-tricks.com/how-to-make-an-unobtrusive-scroll-to-top-button/
+- https://developer.mozilla.org/en-US/docs/Learn/Forms/Form_validation
+- https://moderncss.dev/custom-select-styles-with-pure-css/
+- https://flaviocopes.com/how-to-add-event-listener-multiple-elements-javascript/
