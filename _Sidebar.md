@@ -20,7 +20,7 @@
 ## Client-side
 * [Progressive Enhancement](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Progressive-Enhancement)
 * [API's research](https://github.com/thimogagliano/Project-Tech-22-23/wiki/API's-research)
-* [Client-side Component]()
+* [Client-side Component](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Cli%C3%ABnt-side-Component)
 * [Build Tools](https://github.com/thimogagliano/Project-Tech-22-23/wiki/Build-Tools)
 
 ## Meta 
