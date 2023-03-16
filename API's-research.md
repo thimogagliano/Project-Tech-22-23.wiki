@@ -16,19 +16,24 @@ Ik heb de Interaction Observer API toegepast om een 'Naar begin' knop te maken z
 ### Implementatie van web API
 De code die ik gebruik voor de web API 'Interaction Observer' staat in het mapje `public` genaamd `api.js`. De code is hieronder te zien;
 ```javascript
+// Variabelen
 const titleSection = document.querySelector('.titlesection');
 
-const naarBovenButton = document.querySelector('.naarBegin')
+const naarBovenButton = document.querySelector('.naarBegin');
 
 const options = {
+    // intersection naar beneden verplaatsen met 300 pixels
     rootMargin: '300px'
 };
 
 const observer = new IntersectionObserver(function(entries, observer) {
     entries.forEach(entry => {
+        console.log(entry.target);
         if (entry.isIntersecting) {
+            // als het element 'titleSection' zichtbaar is, verwijder de classList
             naarBovenButton.classList.remove('naarBeginZichtbaar');
         } else {
+            // als het element 'titleSection' niet zichtbaar is, voeg de classList toe
             naarBovenButton.classList.add('naarBeginZichtbaar');
         };  
     });
@@ -60,35 +65,35 @@ De variabelen die ik aanroep in `api.js` zijn hieronder in de HTML te zien:
 ```
 Vervolgens zorg ik er met styling in `style.scss` voor dat de knop onzichtbaar is bij het bezoeken van de pagina en pas in zicht komt wanneer laatste `classList` genaamd 'naarBeginZichtbaar' wordt toegevoegd. De styling is hieronder te zien:
 ```scss
-a.naarBegin {
+.naarBegin {
     padding: 0.5em;
     background-color: $prim-button-color;
-    border: none;
+    border: 2px solid $prim-button-color;
     border-radius: 20px;
     color: $sec-text-color;
     text-decoration: none;
     text-align: center;
     font-weight: 600;
-    width: 8em;
+    width: 7em;
     position: absolute;
     bottom: -100px;
-    left: calc(50% - 4em);
-    transition: 0.2s;
+    left: calc(50% - 3.5em);
+    transition: 0.2s;  
 }
 
-a.naarBeginZichtbaar {
-    padding: 0.5em;
+.naarBeginZichtbaar {
+    padding: 0.2em;
     background-color: $prim-button-color;
-    border: none;
+    border: 2px solid $prim-button-color;
     border-radius: 20px;
     color: $sec-text-color;
     text-decoration: none;
     text-align: center;
     font-weight: 600;
-    width: 8em;
+    width: 7em;
     position: absolute;
     bottom: 100px;
-    left: calc(50% - 4em);
+    left: calc(50% - 3.5em);
     transition: 0.2s;
 }
 ```
@@ -100,6 +105,8 @@ naar
 ```scss
     bottom: -100px;
 ```
+Via onderstaande link is te zien hoe dit eruitziet op de webpagina:
+https://share.vidyard.com/watch/pGcYNmbcH4UeeJn3xKnZE3?
 
 ### Bronnen
 - https://www.youtube.com/watch?v=T8EYosX4NOo (voornamelijk)
