@@ -105,6 +105,12 @@ naar
 ```scss
     bottom: -100px;
 ```
+Daarbij zorgt onderstaande code ervoor dat het scrollen vloeiend verloopt.
+```scss
+html {
+    scroll-behavior: smooth;
+}
+```
 Via onderstaande link is te zien hoe dit eruitziet op de webpagina:
 https://share.vidyard.com/watch/DzbsVSDWKLV5ExiLUjEgSD?
 
